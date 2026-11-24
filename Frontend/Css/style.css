@@ -1,0 +1,149 @@
+/* =========================
+   1. GLOBAL DESIGN VARIABLES
+========================= */
+
+:root {
+    --primary-color: #6542E8;
+    --primary-dark: #5030C7;
+    --secondary-color: #151A30;
+    --background-color: #F7F8FC;
+    --surface-color: #FFFFFF;
+    --text-primary: #171B2D;
+    --text-secondary: #687087;
+    --success-color: #16A36A;
+    --warning-color: #E9A23B;
+    --danger-color: #E84D65;
+    --border-color: #E7E9F1;
+    --font-family: Arial, sans-serif;
+}
+
+/* =========================
+   2. UNIVERSAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   3. BODY STYLING
+========================= */
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   4.SIDEBAR STYLING
+========================= */
+.sidebar {
+    width: 260px;
+
+    background-color: var(--secondary-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   5.LOGO STYLING
+========================= */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.logo-icon {
+    background-color: #6542e8;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 23px;
+}
+
+/* =========================
+   6.NAVIGATION
+========================= */
+.navigation ul {
+    list-style: none;
+    color: #E7E9F1;
+    padding-bottom: 20px;
+
+}
+
+.navigation ul li {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    gap: 15px;
+}
+
+.navigation ul li:hover {
+    background-color: var(--primary-color);
+    border-radius: 15px;
+}
+
+.navigation ul li svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    display: block;
+}
+
+/* =========================
+   7.USER PROFILE
+========================= */
+
+.user-profile {
+    color: white;
+    margin-top: auto;
+    padding: 20px;
+    border-top: 1px solid #343951;
+}
+
+.user-profile h3 {
+    font-size: 16px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.user-profile p {
+    font-size: 13px;
+    color: #B9BED0;
+    padding-left: 30px;
+}
+
+.user-profile svg {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: block;
+    /*background-color: var(--primary-dark);*/
+}

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TaskFlow | Task Manager</title>
     <link rel="stylesheet" href="./Css/style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -17,12 +17,26 @@
         </div>
 
         <nav class="navigation">
+            <p class="nav-heading">MAIN</p>
             <ul>
-                <li><i data-lucide="house"></i>Dashboard</li>
-                <li><i data-lucide="list-checks"></i>Mytasks</li>
+                <li class="active">
+                    <i data-lucide="house"></i>Dashboard
+                </li>
+                <li><i data-lucide="list-checks"></i>Mytasks<span class="nav-count">12</span></li>
                 <li><i data-lucide="circle-check"></i>Completed</li>
                 <li><i data-lucide="star"></i>Important</li>
+                <li><i data-lucide="calendar"></i>Calendar</li>
+            </ul>
+            <p class="nav-heading">ORGANIZATION</p>
+            <ul>
+                <li><i data-lucide="folder-closed"></i>Projects</li>
+                <li><i data-lucide="users-round"></i>Teams</li>
+                <li><i data-lucide="signal"></i>Analytics</li>
+            </ul>
+            <p class="nav-heading">OTHERS</p>
+            <ul>
                 <li><i data-lucide="settings"></i>Settings</li>
+                <li><i data-lucide="circle-question-mark"></i>Help & Support</li>
             </ul>
         </nav>
 
@@ -31,6 +45,98 @@
             <p>dev@example.com</p>
         </div>
     </div>
+
+
+    <div class="main-content">
+
+        <!-- 1. TOP HEADER -->
+        <header class="top-header">
+
+            <!-- Dashboard title and subtitle -->
+
+            <!-- Search bar -->
+
+            <!-- Notification, theme and profile controls -->
+
+        </header>
+
+
+        <!-- 2. WELCOME BANNER -->
+        <section class="welcome-section">
+
+            <!-- Welcome message -->
+
+            <!-- User name -->
+
+            <!-- Pending tasks and date -->
+
+            <!-- Illustration -->
+
+        </section>
+
+
+        <!-- 3. STATISTICS SECTION -->
+        <section class="stats-section">
+
+            <!-- Total Tasks Card -->
+
+            <!-- Completed Tasks Card -->
+
+            <!-- Pending Tasks Card -->
+
+            <!-- Completion Rate Card -->
+
+        </section>
+
+
+        <!-- 4. MAIN DASHBOARD GRID -->
+        <section class="dashboard-grid">
+
+
+            <!-- LEFT COLUMN: TASK MANAGEMENT -->
+            <section class="tasks-section">
+
+                <!-- My Tasks heading -->
+
+                <!-- Add Task button -->
+
+                <!-- Task filters -->
+
+                <!-- Priority filter -->
+
+                <!-- Task list -->
+
+            </section>
+
+
+            <!-- RIGHT COLUMN: DASHBOARD WIDGETS -->
+            <aside class="dashboard-sidebar">
+
+
+                <!-- Quick Stats -->
+                <section class="quick-stats">
+
+                </section>
+
+
+                <!-- Upcoming Deadlines -->
+                <section class="upcoming-deadlines">
+
+                </section>
+
+
+                <!-- Weekly Progress -->
+                <section class="weekly-progress">
+
+                </section>
+
+
+            </aside>
+
+        </section>
+
+    </div>
+
 
     <script>
         lucide.createIcons();

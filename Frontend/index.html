@@ -49,42 +49,121 @@
 
     <div class="main-content">
 
-        <!-- 1. TOP HEADER -->
         <header class="top-header">
 
-            <!-- Dashboard title and subtitle -->
+            <div class="header-left">
+                <h1>Task Manager</h1>
+                <p>Organize your tasks, stay productive, and get things done.</p>
+            </div>
 
-            <!-- Search bar -->
+            <div class="header-right">
 
-            <!-- Notification, theme and profile controls -->
+                <div class="search-container">
+                    <button class="search-btn" type="button" aria-label="Search">
+                        <i data-lucide="search"></i>
+                    </button>
+
+                    <input type="search" placeholder="Search tasks, projects...">
+                </div>
+
+                <div class="notifications">
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </div>
+
+                <div class="theme-toggle">
+                    <i data-lucide="sun"></i>
+
+                    <label class="switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider"></span>
+                    </label>
+
+                    <i data-lucide="moon"></i>
+                </div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">A</div>
+                </div>
+
+            </div>
 
         </header>
 
 
-        <!-- 2. WELCOME BANNER -->
         <section class="welcome-section">
 
-            <!-- Welcome message -->
+            <div class="welcome-content">
 
-            <!-- User name -->
+                <h2>Welcome back, Dev User! 👋</h2>
+                <p>You have 7 pending tasks.Let's make progress today!</p>
 
-            <!-- Pending tasks and date -->
+                <div class="welcome-date">
+                    <i data-lucide="calendar-days"></i>
+                    <span>Monday, November 30, 2026</span>
+                </div>
 
-            <!-- Illustration -->
+            </div>
 
         </section>
 
-
-        <!-- 3. STATISTICS SECTION -->
         <section class="stats-section">
 
-            <!-- Total Tasks Card -->
+            <article class="stat-card total-card">
 
-            <!-- Completed Tasks Card -->
+                <div class="stat-icon">
+                    <i data-lucide="clipboard-list"></i>
+                </div>
 
-            <!-- Pending Tasks Card -->
+                <div class="stat-info">
+                    <p>Total Tasks</p>
+                    <h2>12</h2>
+                </div>
 
-            <!-- Completion Rate Card -->
+            </article>
+
+            <article class="stat-card completed-card">
+
+                <div class="stat-icon">
+                    <i data-lucide="circle-check"></i>
+                </div>
+
+                <div class="stat-info">
+                    <p>Completed</p>
+                    <h2>5</h2>
+                </div>
+
+            </article>
+
+            <article class="stat-card pending-card">
+
+                <div class="stat-icon">
+                    <i data-lucide="clock"></i>
+                </div>
+
+                <div class="stat-info">
+                    <p>Pending</p>
+                    <h2>7</h2>
+                </div>
+
+            </article>
+
+            <article class="stat-card rate-card">
+
+                <div class="stat-icon">
+                    <i data-lucide="chart-no-axes-column-increasing"></i>
+                </div>
+
+                <div class="stat-info">
+                    <p>Completion Rate</p>
+                    <h2>42%</h2>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+            </article>
 
         </section>
 
